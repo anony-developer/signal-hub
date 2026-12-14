@@ -1,6 +1,19 @@
 [
   {
     "type": "win",
+    "name": "Signal # 5464443",
+    "date": "2026-12-14",
+    "startTime": "23:09",
+    "endTime": "11:36",
+    "amount": "$47.30",
+    "multiplier": "1.750x",
+    "target": "Aviator",
+    "note": "Place the bit on time.",
+    "createdAt": "2026-12-14T17:33:58.083Z",
+    "id": "sig_1797269638083_do3qau"
+  },
+  {
+    "type": "win",
     "name": "Signal # 4305432111",
     "date": "2026-12-13",
     "startTime": "23:18",
